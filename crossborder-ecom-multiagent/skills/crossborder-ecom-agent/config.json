@@ -1,0 +1,13 @@
+{
+  "name": "crossborder-ecom-agent",
+  "displayName": "跨境电商选品&竞品监控多Agent系统",
+  "version": "1.0.0",
+  "description": "多Agent协作，实现亚马逊/TikTok Shop竞品采集、选品长链推理、实时监控、自动生成分析报告，适配OpenClaw Agent生态",
+  "author": "self",
+  "capabilities": ["web", "long-reasoning", "multi-agent", "data-analysis"],
+  "entry": "index.js",
+  "dependencies": {
+    "cheerio": "^1.0.0-rc.12",
+    "node-fetch": "^3.3.2"
+  }
+}
